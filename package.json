@@ -1,0 +1,20 @@
+{
+  "name": "md-toc",
+  "version": "0.1.0",
+  "description": "Generate a table of contents for a Markdown file",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "md-toc": "src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "toc": "tsx src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
